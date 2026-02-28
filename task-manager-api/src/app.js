@@ -1,4 +1,6 @@
 import express from "express";
+import taskRoutes from "./routers/taskRoutes.js";
+import authRoutes from "./routers/authRoutes.js";
 
 
 
@@ -11,7 +13,7 @@ app.use(express.json());
 
 
 //Routes
-// app.use("/api/tasks", taskRoutes);
-// app.use("/api/auth", authRoutes);
+app.use("/api/tasks", taskRoutes);
+app.use("/api/auth", authRoutes);
 
 export default app;
